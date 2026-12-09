@@ -1,0 +1,23 @@
+# Python virtual environments
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+
+# Generated application data
+data/chroma_db/
+data/frames/
+data/videos/
+
+# Local/editor settings
+.agents/
+.vscode/
+
+# Environment and secrets
+.env
+.env.*
+*.secret
+
+# OS files
+.DS_Store
+Thumbs.db
